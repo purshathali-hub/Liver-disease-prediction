@@ -39,6 +39,13 @@ The application follows a component-based frontend architecture.
 3. **AI Service:** `geminiService.ts` sends the submitted information to the Google Gemini API and processes its structured response.
 4. **Result Display:** The application presents the generated risk category, explanation, risk factors, and recommendations.
 
+## 🏗️ Application Architecture
+
+![Liver Disease Prediction Application Architecture](liver-disease-architecture.webp)
+
+*Architecture diagram showing the React components, application state, Gemini service, and shared data contracts.*
+
+*Architecture diagram generated using GitDiagrams.*
 ## 🔄 Application Workflow
 
 1. The user opens the application.
