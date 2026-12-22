@@ -41,7 +41,7 @@ The application follows a component-based frontend architecture.
 
 ## 🏗️ Application Architecture
 
-![Liver Disease Prediction Application Architecture](liver-disease-architecture.webp)
+![Liver Disease Prediction Application Architecture](liver-disease-architecture.png)
 
 *Architecture diagram showing the React components, application state, Gemini service, and shared data contracts.*
 
